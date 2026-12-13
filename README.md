@@ -9,14 +9,24 @@ Network engineer from Czechia. At work I deal with enterprise networks
 - Homelab: Proxmox, NAS, backups and monitoring
 - AI tooling: learning to use AI assistants and agents in practice, safely
 
-## NetKit
+## My apps
 
-[NetKit](https://github.com/Losminek/netkit) is my network toolkit for Android 10+: Wi-Fi analyzer,
-LAN scanner, SSH client, Wake-on-LAN and speed tests in one app. Kotlin and Jetpack Compose, Czech and
-English UI, no account, ads or analytics. Signed APKs are in
-[Releases](https://github.com/Losminek/netkit/releases/latest).
+**NetKit.** [NetKit](https://github.com/Losminek/netkit) is a network toolkit for Android 10+: Wi-Fi analyzer,
+LAN scanner, SSH client, Wake-on-LAN and speed tests in one app. No account, ads or analytics. An iOS version
+is [in progress](https://github.com/Losminek/netkit-ios).
+
+**CartKit.** [CartKit](https://github.com/Losminek/cartkit) keeps loyalty cards, store flyers and shopping lists
+on an Android phone, offline and without an account. Flyer sources come as a signed data set in
+[cartkit-recepty](https://github.com/Losminek/cartkit-recepty).
+
+Both are Kotlin and Jetpack Compose with Czech and English UI. Signed APKs are in GitHub Releases.
 
 ## Open-source contributions
+
+**Hlas.** I'm writing the Linux client of [Hlas](https://github.com/GedeonDrapak/hlas), a Czech-first dictation
+app by [Gedeon Drapák](https://github.com/GedeonDrapak). It is in Rust, over the shared core. The first Linux beta
+shipped in Hlas 0.7.0, with a .deb, an AppImage, a tray and paste on Wayland and X11. GTK 4 windows and
+hold-to-talk on X11 are next.
 
 **Crafting Apps.** Czech is my native language, so I help the [storytold](https://github.com/storytold)
 Crafting Apps speak Czech. The Czech interface is in PdfCraft, PhotoCraft, VectorCraft, WordCraft, GridCraft,
